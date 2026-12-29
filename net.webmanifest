@@ -1,0 +1,31 @@
+{
+  "name": "多人連線測試版",
+  "short_name": "連線測試版",
+  "description": "校園大賽跑：八個角色互打、放絕招，學務主任閻羅王在後面追！",
+  "lang": "zh-Hant-TW",
+  "start_url": "./net.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#24306b",
+  "theme_color": "#1b2450",
+  "icons": [
+    {
+      "src": "icon-net-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-net-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./net.html"
+}
